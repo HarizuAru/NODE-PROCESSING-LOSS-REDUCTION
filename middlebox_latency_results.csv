@@ -1,0 +1,16 @@
+Run,Factor1_Type,Factor2_Encryption,Factor3_PacketSize,Level_Type,Level_Encryption,Level_PacketSize,Delay_us,Throughput_Mbps
+1,NAT,None,512,-1,-1,0,10.0,409.6
+2,IPsec VPN,None,512,1,-1,0,50.0,81.92
+3,NAT,AES-256,512,-1,1,0,20.24,202.37
+4,IPsec VPN,AES-256,512,1,1,0,60.24,67.99
+5,NAT,AES-128,64,-1,0,-1,10.64,48.12
+6,IPsec VPN,AES-128,64,1,0,-1,50.64,10.11
+7,NAT,AES-128,1500,-1,0,1,25.0,480.0
+8,IPsec VPN,AES-128,1500,1,0,1,65.0,184.62
+9,Stateful Firewall,None,64,0,-1,-1,25.0,20.48
+10,Stateful Firewall,AES-256,64,0,1,-1,66.28,7.72
+11,Stateful Firewall,None,1500,0,-1,1,25.0,480.0
+12,Stateful Firewall,AES-256,1500,0,1,1,55.0,218.18
+13,Stateful Firewall,AES-128,512,0,0,0,30.12,135.99
+14,Stateful Firewall,AES-128,512,0,0,0,30.12,135.99
+15,Stateful Firewall,AES-128,512,0,0,0,30.12,135.99
